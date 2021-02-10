@@ -1,0 +1,3 @@
+An Arduino UNO currently controls the LEDs themselves. The WS2812b protocol is implemented in assembly language for precise timing control. The UNO doesn't have enough RAM to store all the pixel information for each shelf in a discrete way, and I have considered several alternatives (an FPGA implementation could write to all 10 strings simultaneously, for example), but for now I'd prefer not to sink more time and money into this.
+
+The new plan is to live-stream "programs" from [[The Raspberry Pi]] to the Arduino, and so all the brains are on the rPi, and the Arduino just listens and updates LEDs.
