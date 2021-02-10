@@ -9,5 +9,7 @@ I would like to avoid writing software where possible. My initial plans consiste
 # Pieces and Parts
 
 [[The LEDs]]
+
 [[The Arduino]]
+
 [[The Raspberry Pi]]
