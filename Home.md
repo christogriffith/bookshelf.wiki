@@ -13,3 +13,8 @@ I would like to avoid writing software where possible. My initial plans consiste
 [[The Arduino]]
 
 [[The Raspberry Pi]]
+
+# Links
+[Open Pixel Control](http://openpixelcontrol.org/) - Potential for use between rPi and Arduino 
+[Open Lighting Architecture github](https://github.com/OpenLightingProject/ola)
+[Open Lighting Architecture wiki](https://wiki.openlighting.org/index.php/Open_Lighting_Architecture)
